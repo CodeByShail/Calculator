@@ -13,17 +13,23 @@ body{
     background: linear-gradient(45deg,#0a0a0a,#3a4452);
 }
 .calculator{
+    width: 95%;
+    max-width: 370px;
     border: 1px solid #717377;
     padding: 20px;
     border-radius: 16px;
     background:transparent ;
     box-shadow: 0px 3px 15px rgba(113, 115, 119, 0.5);
 }
+.calculator div{
+    display: flex;
+    justify-content: center;
+}
 input{
-    width: 20rem;
+    width: 100%;
     border: none;
     padding: 24px;
-    margin: 10px;
+    margin: 10px 0;
     background:transparent;
     box-shadow: 0px 3px 15px rgba(84, 84, 84, 0.1);
     font-size: 40px;
@@ -38,7 +44,7 @@ button{
     border: none;
     width: 60px;
     height: 60px;
-    margin: 10px;
+    margin: 8px ;
     border-radius: 50%;
     background: transparent;
     color: #ffffff;
@@ -64,23 +70,25 @@ button:hover{
 
 /* ------- Responsive ----- */
 
-@media (max-width: 300px){
-
-    .calculator{
+@media (max-width: 480px){
+   .calculator{
+        width: 90%;
+        max-width: 340px;
         padding: 15px;
     }
-
     input{
-        width: 100%;
-        font-size: 30px;
-        padding: 20px;
-        margin: 5px 0;
+        font-size: 22px;
+        padding: 12px;  
     }
-
     button{
-        width: 50px;
-        height: 50px;
-        margin: 5px;
-        font-size: 18px;
+        width: 18vw;
+        height: 18vw;
+        max-width: 50px;
+        max-height: 50px;
+        margin: 4px;
+        font-size: 16px;
+
     }
-}
+} 
+
+
