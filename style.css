@@ -64,7 +64,7 @@ button:hover{
 
 /* ------- Responsive ----- */
 
-@media (max-width: 400px){
+@media (max-width: 300px){
 
     .calculator{
         padding: 15px;
